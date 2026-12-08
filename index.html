@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>New Rajputana Finance – Fast, fair loans</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <a class="logo" href="#top"><i></i>New Rajputana Finance</a>
+      <nav><a data-v="home" href="#top">Home</a><a class="hide" href="#loans">Loans</a><a data-v="about"
+          href="#about">About us</a><a data-v="contact" href="#contact">Contact us</a><a class="btn dark"
+          href="#apply">Apply now</a></nav>
+    </header>
+  </div>
+  <div id="v-home">
+    <div class="wrap">
+      <div class="slider" role="region" aria-roledescription="carousel" aria-label="Featured loans">
+        <div class="track" id="track">
+          <div class="slide s1">
+            <div><span class="tag">Personal loan</span>
+              <h2>Up to ₹25 lakh, no collateral</h2>
+              <p>Cover medical bills, weddings or travel with a quick, paperless approval.</p><a class="btn"
+                href="#apply" data-t="Personal loan">Apply now</a>
+            </div>
+            <svg viewBox="0 0 200 200" aria-hidden="true">
+              <circle cx="70" cy="150" r="34" fill="#f8cf7a" />
+              <circle cx="150" cy="140" r="28" fill="#f8cf7a" />
+              <circle cx="100" cy="90" r="66" fill="#f2b134" />
+              <circle cx="100" cy="90" r="54" fill="none" stroke="#c98a1b" stroke-width="4" /><text x="100" y="114"
+                text-anchor="middle" font-size="72" font-weight="800" fill="#2b1d00" font-family="sans-serif">₹</text>
+            </svg>
+          </div>
+          <div class="slide s2">
+            <div><span class="tag">Home loan</span>
+              <h2>Make your dream home yours</h2>
+              <p>Rates from 8.6% a year, with repayment terms of up to 30 years.</p><a class="btn" href="#apply"
+                data-t="Home loan">Apply now</a>
+            </div>
+            <svg viewBox="0 0 200 200" aria-hidden="true">
+              <polygon points="100,22 180,92 20,92" fill="#f2b134" />
+              <rect x="36" y="92" width="128" height="84" rx="4" fill="#fff" />
+              <rect x="86" y="116" width="28" height="60" rx="4" fill="#9a6b0c" />
+              <rect x="48" y="106" width="24" height="24" rx="3" fill="#f3dfaa" />
+              <rect x="128" y="106" width="24" height="24" rx="3" fill="#f3dfaa" />
+              <rect x="134" y="40" width="14" height="28" fill="#fff" />
+            </svg>
+          </div>
+          <div class="slide s3">
+            <div><span class="tag">Business loan</span>
+              <h2>Grow your business faster</h2>
+              <p>Working capital, machinery and expansion loans for shops, startups and MSMEs.</p><a class="btn"
+                href="#apply" data-t="Business loan">Apply now</a>
+            </div>
+            <svg viewBox="0 0 200 200" aria-hidden="true">
+              <rect x="28" y="120" width="32" height="58" rx="4" fill="#fff" />
+              <rect x="76" y="92" width="32" height="86" rx="4" fill="#fff" />
+              <rect x="124" y="60" width="32" height="118" rx="4" fill="#fff" />
+              <polyline points="30,96 78,66 112,76 168,28" fill="none" stroke="#f2b134" stroke-width="8"
+                stroke-linecap="round" stroke-linejoin="round" />
+              <polygon points="184,22 150,24 170,50" fill="#f2b134" />
+            </svg>
+          </div>
+          <div class="slide s4">
+            <div><span class="tag">Education loan</span>
+              <h2>Invest in your future</h2>
+              <p>Fund studies in India or abroad, with a repayment holiday until you graduate.</p><a class="btn"
+                href="#apply" data-t="Education loan">Apply now</a>
+            </div>
+            <svg viewBox="0 0 200 200" aria-hidden="true">
+              <polygon points="100,40 190,82 100,124 10,82" fill="#f2b134" />
+              <path d="M52 106v34c0 14 96 14 96 0v-34l-48 22z" fill="#fff" />
+              <line x1="178" y1="88" x2="178" y2="140" stroke="#fff" stroke-width="5" />
+              <circle cx="178" cy="146" r="8" fill="#f2b134" />
+            </svg>
+          </div>
+        </div>
+        <button class="sl-btn sl-prev" id="slp" aria-label="Previous slide">‹</button>
+        <button class="sl-btn sl-next" id="sln" aria-label="Next slide">›</button>
+        <div class="dots" id="dots"></div>
+      </div>
+
+      <main id="top">
+        <div class="hero">
+          <div>
+            <h1>Money when you need it, on terms you can read.</h1>
+            <p class="lead">Personal, home, business and education loans with clear interest rates, no hidden charges,
+              and approval decisions in as little as 24 hours.</p>
+            <a class="btn" href="#apply">Check your eligibility</a>
+            <div class="trust"><span><b>50,000+</b> customers served</span><span><b>₹1,200 Cr</b>
+                disbursed</span><span><b>4.8/5</b> customer rating</span></div>
+          </div>
+          <div class="calc" aria-labelledby="ch">
+            <h2 id="ch">Plan your monthly payment</h2>
+            <label for="amt"><span>Loan amount</span><span id="amtv"></span></label>
+            <input id="amt" type="range" min="50000" max="5000000" step="50000" value="500000">
+            <label for="rate"><span>Interest rate (per year)</span><span id="ratev"></span></label>
+            <input id="rate" type="range" min="7" max="24" step="0.25" value="10.5">
+            <label for="ten"><span>Repay over</span><span id="tenv"></span></label>
+            <input id="ten" type="range" min="6" max="120" step="6" value="48">
+            <div class="emi" aria-live="polite">
+              <small>Your monthly payment (EMI)</small>
+              <strong id="emi"></strong>
+              <dl>
+                <div>
+                  <dt>Total interest</dt>
+                  <dd id="int"></dd>
+                </div>
+                <div>
+                  <dt>Total payable</dt>
+                  <dd id="tot"></dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <section id="loans">
+      <div class="wrap">
+        <div class="sec-h">
+          <h2>A loan for what you’re planning</h2>
+          <p>Pick a loan type to start your application. Rates shown are indicative and depend on your profile.</p>
+        </div>
+        <div class="loans">
+          <div class="loan">
+            <h3>Personal loan</h3>
+            <p>Medical bills, travel, weddings or any big expense. Up to ₹25 lakh with no collateral.</p>
+            <div class="rate">From 10.5% <span>per year</span></div><button data-t="Personal loan">Apply for this
+              loan</button>
+          </div>
+          <div class="loan">
+            <h3>Home loan</h3>
+            <p>Buy, build or renovate. Up to ₹5 crore with tenures up to 30 years.</p>
+            <div class="rate">From 8.6% <span>per year</span></div><button data-t="Home loan">Apply for this
+              loan</button>
+          </div>
+          <div class="loan">
+            <h3>Business loan</h3>
+            <p>Working capital, machinery or expansion for shops, startups and MSMEs.</p>
+            <div class="rate">From 12% <span>per year</span></div><button data-t="Business loan">Apply for this
+              loan</button>
+          </div>
+          <div class="loan">
+            <h3>Education loan</h3>
+            <p>Tuition and living costs for studies in India or abroad, with a repayment holiday.</p>
+            <div class="rate">From 9.25% <span>per year</span></div><button data-t="Education loan">Apply for this
+              loan</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="how">
+      <div class="wrap">
+        <div class="sec-h">
+          <h2>Three steps, no branch visit</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Tell us what you need</h3>
+            <p>Fill in a short form with your loan amount and basic details. It takes about two minutes.</p>
+          </li>
+          <li>
+            <h3>Upload your documents</h3>
+            <p>Share your ID, address proof and income proof from your phone. We verify them digitally.</p>
+          </li>
+          <li>
+            <h3>Get the money</h3>
+            <p>Once approved, funds reach your bank account, usually within 24 to 48 hours.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="sec-h">
+          <h2>Why customers choose New Rajputana Finance</h2>
+        </div>
+        <div class="why">
+          <div>
+            <h3>Clear pricing</h3>
+            <p>You see the interest rate, processing fee and total cost before you accept.</p>
+          </div>
+          <div>
+            <h3>No penalty for early repayment</h3>
+            <p>Part-pay or close your loan early on floating-rate loans without extra charges.</p>
+          </div>
+          <div>
+            <h3>Flexible repayment</h3>
+            <p>Choose a tenure from 6 months to 30 years and change your EMI date once a year.</p>
+          </div>
+          <div>
+            <h3>Secure and regulated</h3>
+            <p>Your data is encrypted, and we follow RBI guidelines on fair lending.</p>
+          </div>
+          <div>
+            <h3>People who answer</h3>
+            <p>Call or chat with a loan advisor from 9 am to 8 pm, Monday to Saturday.</p>
+          </div>
+          <div>
+            <h3>Quick decisions</h3>
+            <p>Most complete applications get a decision within one working day.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="apply">
+      <div class="wrap apply">
+        <div>
+          <h2>Start your application</h2>
+          <p>Share a few details and a loan advisor will call you within one working day. Checking your eligibility does
+            not affect your credit score.</p>
+        </div>
+        <div class="card">
+          <form id="fm" onsubmit="return false" novalidate>
+            <div class="row">
+              <div class="f"><label for="nm">Full name</label><input id="nm" autocomplete="name"></div>
+              <div class="f"><label for="ph">Mobile number</label><input id="ph" type="tel" inputmode="numeric"
+                  autocomplete="tel" placeholder="10-digit number"></div>
+            </div>
+            <div class="row">
+              <div class="f"><label for="lt">Loan type</label><select id="lt">
+                  <option>Personal loan</option>
+                  <option>Home loan</option>
+                  <option>Business loan</option>
+                  <option>Education loan</option>
+                </select></div>
+              <div class="f"><label for="la">Amount needed (₹)</label><input id="la" type="number" inputmode="numeric"
+                  min="10000" placeholder="e.g. 500000"></div>
+            </div>
+            <p class="err" id="er" role="alert"></p>
+            <button class="btn dark" id="sb" type="button" style="width:100%">Request a call back</button>
+          </form>
+          <div class="ok" id="ok" hidden>
+            <h3 id="okh">Request received</h3>
+            <p id="okp"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="sec-h">
+          <h2>Loved by families and founders across Rajasthan</h2>
+        </div>
+        <div class="tgrid">
+          <div class="tcard">
+            <div class="st">★★★★★</div>
+            <p>My home loan was approved in two days and the advisor explained every charge. No surprises at all.</p>
+            <b>Meena Sharma</b><small>Home loan, Jaipur</small>
+          </div>
+          <div class="tcard">
+            <div class="st">★★★★★</div>
+            <p>We expanded our workshop with a business loan. The EMI was easy to plan using their calculator.</p>
+            <b>Vikram Singh Shekhawat</b><small>Business loan, Jodhpur</small>
+          </div>
+          <div class="tcard">
+            <div class="st">★★★★★</div>
+            <p>The repayment holiday helped my son focus on his studies. The paperwork was fully online.</p><b>Anita
+              Joshi</b><small>Education loan, Udaipur</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap faq">
+        <div class="sec-h">
+          <h2>Common questions</h2>
+        </div>
+        <details>
+          <summary>Who can apply?</summary>
+          <p>Salaried and self-employed Indian residents aged 21 to 65 with a regular income and a credit score of 700
+            or above.</p>
+        </details>
+        <details>
+          <summary>Which documents do I need?</summary>
+          <p>PAN card, Aadhaar, the last three months of bank statements, and salary slips or income tax returns.</p>
+        </details>
+        <details>
+          <summary>How long does approval take?</summary>
+          <p>Most complete applications are decided within one working day. Money is sent to your bank account after you
+            accept the offer.</p>
+        </details>
+        <details>
+          <summary>Are there any fees?</summary>
+          <p>A one-time processing fee of up to 2% applies. We show every charge in your offer before you accept.</p>
+        </details>
+      </div>
+    </section>
+
+    <div class="cta">
+      <h2>Ready to take the next step?</h2>
+      <p>Check your eligibility in two minutes. It will not affect your credit score.</p><a class="btn"
+        href="#apply">Apply now</a>
+    </div>
+
+  </div>
+
+  <div id="v-about" class="view" hidden>
+    <div class="wrap">
+      <div class="pbanner"><span class="tag">About us</span>
+        <h1>Lending built on trust, rooted in Rajasthan</h1>
+        <p>We help families and businesses borrow with confidence, with clear terms and people who answer your
+          questions.</p>
+      </div>
+      <div class="abt">
+        <div>
+          <h2>Our story</h2>
+          <p>New Rajputana Finance began with a simple belief: borrowing money should never feel confusing or unfair.
+            Too many people in our region were handed long documents full of hidden charges.</p>
+          <p>Today we offer personal, home, business and education loans with a clear rate, a clear fee and a clear
+            total cost, explained before you sign.</p><a class="btn" href="#apply">Apply for a loan</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>50,000+</b><span>Customers served</span></div>
+          <div class="stat"><b>₹1,200 Cr</b><span>Loans disbursed</span></div>
+          <div class="stat"><b>4.8/5</b><span>Customer rating</span></div>
+          <div class="stat"><b>24 hrs</b><span>Typical decision time</span></div>
+        </div>
+      </div>
+      <div class="sec-h">
+        <h2>What we stand for</h2>
+      </div>
+      <div class="why" style="margin-bottom:70px">
+        <div>
+          <h3>Honesty first</h3>
+          <p>No hidden fees and no fine print surprises. Every charge is shown before you accept.</p>
+        </div>
+        <div>
+          <h3>Respect for your time</h3>
+          <p>Digital paperwork, fast decisions and an advisor who calls back when they say they will.</p>
+        </div>
+        <div>
+          <h3>Community focus</h3>
+          <p>We lend to local families, shopkeepers and students, and we grow when they grow.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="v-contact" class="view" hidden>
+    <div class="wrap">
+      <div class="pbanner"><span class="tag">Contact us</span>
+        <h1>We’re here to help</h1>
+        <p>Call, email or visit us. Our advisors reply within one working day.</p>
+      </div>
+      <div class="cgrid">
+        <div>
+          <div class="ci"><i>📞</i>
+            <div><b>Call us</b><span>+91 9610608681</span></div>
+          </div>
+          <div class="ci"><i>✉️</i>
+            <div><b>Email us</b><span>support@newrajputanafinance.com</span></div>
+          </div>
+          <div class="ci"><i>📍</i>
+            <div><b>Visit our office</b><span>403, Anukampa Towar, MI Road, Jaipur</span></div>
+          </div>
+          <div class="ci"><i>🕘</i>
+            <div><b>Working hours</b><span>Monday to Saturday, 10.00 am - 5.00 pm</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div id="cfm">
+            <div class="row">
+              <div class="f"><label for="cn">Full name</label><input id="cn" autocomplete="name"></div>
+              <div class="f"><label for="cp">Mobile number</label><input id="cp" type="tel" inputmode="numeric"
+                  autocomplete="tel"></div>
+            </div>
+            <div class="f"><label for="ce">Email (optional)</label><input id="ce" type="email" autocomplete="email">
+            </div>
+            <div class="f"><label for="cm">How can we help?</label><textarea id="cm"></textarea></div>
+            <p class="err" id="cer" role="alert"></p>
+            <button class="btn dark" id="csb" type="button" style="width:100%">Send message</button>
+          </div>
+          <div class="ok" id="cok" hidden>
+            <h3>Message sent</h3>
+            <p id="cokp"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div><b>New Rajputana Finance</b><br>Jaipur, Rajasthan, India</div>
+        <div>support@newrajputanafinance.example<br>1800-000-0000 (Mon–Sat, 9 am–8 pm)</div>
+      </div>
+      <p style="margin-top:18px">Interest rates and terms are indicative and subject to credit approval. Please read all
+        loan documents carefully before accepting an offer.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+
+</html>
